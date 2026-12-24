@@ -1,6 +1,7 @@
 # BlacktTick
 <div align="center">
 
+
 ![blacktick: venda de ingressos para eventos](docs/banner.png)
 
 ![Python](https://img.shields.io/badge/Python-3-c8ff3d?style=flat-square&labelColor=0b0b0f&logo=python&logoColor=c8ff3d)
