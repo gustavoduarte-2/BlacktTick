@@ -1,1 +1,76 @@
 # BlacktTick
+<div align="center">
+
+blacktick: venda de ingressos para eventos
+
+Python SQLite
+
+Venda de ingressos para eventos, com estoque controlado e entrada uma só vez.
+
+Funções · Executar · Venda · Documentação
+
+</div>
+🎯 Sobre o projeto
+
+Projeto de estudo para praticar análise de sistemas: levantar requisitos, modelar o banco, programar as regras de negócio e testar. É usado pelo terminal.
+
+🎟️ O que o sistema faz
+Função	Descrição
+Cadastros	Eventos, lotes (ex.: Pista, VIP) e clientes
+Venda	Gera um código único para cada ingresso
+Estoque	Não vende além da quantidade do lote
+Cancelamento	Cancela o pedido e devolve os ingressos ao estoque
+Portaria	Cada código é aceito uma vez só
+Relatórios	Vendas por evento e clientes que mais compraram
+🚀 Como executar
+
+Precisa apenas do Python 3, sem instalar nenhuma biblioteca.
+
+bash
+python main.py
+
+Na primeira execução, o arquivo blacktick.db é criado com dados fictícios de exemplo. Para recomeçar do zero, apague esse arquivo. No Linux ou macOS, o comando pode ser python3.
+
+Trecho da lista de eventos:
+
+text
+[1] Festival Indie - Parque Central (fictício) - 2027-02-22 16:00
+    lote 1: Pista - R$ 80,00 - 200 disponíveis
+    lote 2: VIP - R$ 180,00 - 30 disponíveis
+
+Para rodar os testes:
+
+bash
+python -m unittest
+🔄 Como uma venda acontece
+falhou
+passou
+Cliente, lote e quantidade
+Conferir regras
+Nada é gravado
+Criar pedido
+Gerar ingressos com código
+📚 Documentação
+Requisitos, regras de negócio e casos de uso
+Modelo de dados (diagrama ER e dicionário)
+index.html: página de apresentação do projeto
+🗂️ Organização
+text
+main.py                  menu no terminal (entrada e saída de dados)
+blacktick/banco.py       conexão e criação do banco
+blacktick/cadastros.py   eventos, lotes e clientes
+blacktick/vendas.py      venda, cancelamento e portaria
+blacktick/relatorios.py  consultas dos relatórios
+sql/schema.sql           tabelas
+sql/dados_exemplo.sql    dados fictícios
+tests/                   testes automatizados
+docs/                    documentação e imagem
+index.html               página de apresentação
+⚠️ Limitações
+Não há pagamento: a venda é apenas registrada.
+Não há login nem níveis de acesso.
+O sistema funciona só pelo terminal.
+🔭 Próximos passos possíveis
+Cancelar um evento inteiro
+Meia-entrada
+Versão web do sistema
