@@ -1,5 +1,6 @@
 # BlacktTick
-<div align="center">
+<div align="center"> <img width="2560" height="800" alt="image" src="https://github.com/user-attachments/assets/c1ae26bd-08e5-4d3a-8218-bb63e534d7f7" />
+
 
 
 ![blacktick: venda de ingressos para eventos](docs/banner.png)
