@@ -86,15 +86,5 @@ docs/                    documentação e imagem
 index.html               página de apresentação
 ```
 
-## ⚠️ Limitações
 
-- Não há pagamento: a venda é apenas registrada.
-- Não há login nem níveis de acesso.
-- O sistema funciona só pelo terminal.
-
-## 🔭 Próximos passos possíveis
-
-- Cancelar um evento inteiro
-- Meia-entrada
-- Versão web do sistema
 
