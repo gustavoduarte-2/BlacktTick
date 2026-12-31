@@ -16,7 +16,7 @@
 
 ---
 
-## 🎯 Sobre o projeto
+##  Sobre o projeto
 
 Projeto de estudo para praticar análise de sistemas: levantar requisitos, modelar o banco, programar as regras de negócio e testar. É usado pelo terminal.
 
@@ -31,7 +31,7 @@ Projeto de estudo para praticar análise de sistemas: levantar requisitos, model
 | **Portaria** | Cada código é aceito uma vez só |
 | **Relatórios** | Vendas por evento e clientes que mais compraram |
 
-## 🚀 Como executar
+## Como executar
 
 Precisa apenas do Python 3, sem instalar nenhuma biblioteca.
 
@@ -55,7 +55,7 @@ Para rodar os testes:
 python -m unittest
 ```
 
-## 🔄 Como uma venda acontece
+## Como uma venda acontece
 
 ```mermaid
 flowchart LR
